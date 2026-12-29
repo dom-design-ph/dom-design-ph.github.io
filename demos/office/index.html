@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Office automation demo</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside>
+  <div class="brand"><b>Sample Company</b><span>Office system</span></div>
+  <nav id="nav" aria-label="Main"></nav>
+  <p class="note">Demo with sample data. Your changes stay in this browser. <button type="button" class="link" data-act="reset">Reset demo</button></p>
+</aside>
+<main>
+  <header class="bar"><div><h1 id="title"></h1><p id="date"></p></div><label><span>Signed in as</span><select id="who"></select></label></header>
+  <div id="view"></div>
+  <p class="foot">Demo with sample data. Your changes stay in this browser. <button type="button" class="link" data-act="reset">Reset demo</button></p>
+</main>
+<dialog id="pop"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="engine.js"></script>
+<script src="pdf.js"></script>
+<script src="xlsx.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
