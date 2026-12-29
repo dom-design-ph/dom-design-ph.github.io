@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Your Hotel · Operations (Demo)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+  <div class="demo-bar"><b>DEMO</b> &middot; Sample guests and figures only &middot; Your changes stay in this browser &middot; By Dom Design</div>
+  <div id="app"></div>
+  <dialog id="dlg"></dialog>
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/acct.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/app-more.js"></script>
+  <script src="assets/js/acct-ui.js"></script>
+  <script src="assets/js/excel.js"></script>
+  <script>
+    A.start();
+    // ?as=manager&view=rooms signs in to the demo automatically
+    (function () {
+      var q = new URLSearchParams(location.search), as = q.get("as"), view = q.get("view");
+      if (as && (!QM.me() || QM.me().id !== as)) { try { QM.login(as, "1234"); } catch (e) { console.warn(e); } }
+      if (as && QM.me()) A.go(view || "dash");
+    })();
+  </script>
+</body>
+</html>
