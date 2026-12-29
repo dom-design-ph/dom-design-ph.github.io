@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurant ordering and inventory system | Dom Design</title>
+<meta name="description" content="Online ordering, a live kitchen board, recipes, ingredient stock and food cost for restaurants and cafes. Try the live demos.">
+<meta property="og:title" content="Restaurant ordering and inventory system | Dom Design">
+<meta property="og:description" content="Online ordering, a live kitchen board, recipes, ingredient stock and food cost for restaurants and cafes. Try the live demos.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#14261e">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..850&family=Kalam:wght@400&display=swap">
+<link rel="stylesheet" href="css/site.css">
+
+</head>
+<body class="is-rest">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">Dom Design</a><nav aria-label="Main"><a href="hotels.html">Hotels</a><a href="restaurants.html" aria-current="page">Restaurants</a><a href="faq.html">FAQ</a></nav><a class="btn" href="#contact">Contact</a></div></header>
+<main id="main">
+<section class="ledger hero"><div class="wrap">
+  <div class="words">
+    <h1>Every order counted. Every ingredient too.</h1>
+    <p class="lead">Customers order from their phone, the kitchen sees it right away, and the stock goes down by itself. You finally see what you sold, what it cost and what to buy.</p>
+    <div class="row"><a class="btn accent" href="#demo">Try the live demo</a><a class="btn line" href="#contact">Ask about your restaurant</a></div>
+  </div>
+  <div class="screen"><img src="img/kitchen.jpg" alt="Kitchen board with new, preparing and ready orders" width="1360" height="850"></div>
+</div></section>
+
+<section class="sheet" id="demo"><div class="wrap">
+  <div class="intro"><h2>Be the customer and the kitchen</h2><p class="lead">Start both screens. Place an order on the phone and it appears on the kitchen board next to it.</p></div>
+  <div class="row" style="margin-bottom:24px"><button class="btn accent" data-start="shop kitchen">Start both screens</button></div>
+  <div class="pair">
+    <div><h3>Your customer's phone</h3>
+      <div class="demo" id="shop" data-title="Customer ordering demo" data-src="demos/ordering/index.html" data-mh="640"><img class="poster" src="img/shop.jpg" alt=""><div class="go"><button class="btn" data-start="shop">Start ordering</button></div></div>
+      <div class="under"><a data-full="shop" href="demos/ordering/index.html" target="_blank" rel="noopener">Open full screen</a></div></div>
+    <div><h3>Your kitchen and office</h3>
+      <div class="tabs" data-for="kitchen" role="group" aria-label="Choose a page of the staff side">
+        <button aria-pressed="true" data-src="demos/ordering/admin.html?as=manager&view=orders" data-note="New orders appear here by themselves.">Orders</button>
+        <button aria-pressed="false" data-src="demos/ordering/admin.html?as=manager&view=stock" data-note="Every order takes its ingredients out of this list.">Ingredients</button>
+        <button aria-pressed="false" data-src="demos/ordering/admin.html?as=manager&view=menu" data-note="Change prices, photos and what is sold out.">Menu</button>
+        <button aria-pressed="false" data-src="demos/ordering/admin.html?as=manager&view=reports" data-note="Sales, cost and best sellers for the dates you pick.">Reports</button>
+      </div>
+      <div class="demo" id="kitchen" data-title="Kitchen and admin demo" data-src="demos/ordering/admin.html?as=manager&view=orders" data-w="1180" data-h="860" data-mh="640"><img class="poster" src="img/kitchen.jpg" alt=""><div class="go"><button class="btn" data-start="kitchen">Start the kitchen screen</button></div></div>
+      <div class="under"><span id="kitchen-note" aria-live="polite">New orders appear here by themselves.</span><a data-full="kitchen" href="demos/ordering/admin.html?as=manager&view=orders" target="_blank" rel="noopener">Open full screen</a></div></div>
+  </div>
+  <ul class="try"><li><b>Order a Classic Burger</b>Choose take out, then use any name and number.</li><li><b>Move it along</b>Tap Start preparing, then Mark ready.</li><li><b>Check the stock</b>Open Ingredients. The buns and patties went down.</li></ul>
+</div></section>
+
+<section id="inventory"><div class="wrap">
+  <div class="intro"><h2>Only need the inventory? Start there.</h2><p class="lead">This one is for restaurants, cafés and stores that want proper stock control first: recipes, food cost, expiry dates, reorder lists and Excel reports.</p></div>
+  <div class="tabs" data-for="stock" role="group" aria-label="Choose an inventory page">
+    <button aria-pressed="true" data-src="demos/stock/index.html?as=owner#/dashboard" data-note="Dashboard: sales, food cost, expiring items and what to reorder.">Dashboard</button>
+    <button aria-pressed="false" data-src="demos/stock/index.html?as=owner#/recipes" data-note="Menu and recipes: see the cost of every dish.">Recipes and cost</button>
+    <button aria-pressed="false" data-src="demos/stock/index.html?as=owner#/stock" data-note="Stock in and out: deliveries, waste and counts, each with a reason.">Stock in and out</button>
+    <button aria-pressed="false" data-src="demos/stock/index.html?as=owner#/reorder" data-note="Reorder: items below the minimum you set.">Reorder list</button>
+    <button aria-pressed="false" data-src="demos/stock/index.html?as=owner#/reports" data-note="Reports: daily, weekly, monthly or your own dates, in Excel.">Reports</button>
+  </div>
+  <div class="demo" id="stock" data-title="Inventory system demo" data-src="demos/stock/index.html?as=owner#/dashboard" data-w="1280" data-h="800" data-mh="660"><img class="poster" src="img/stock-dashboard.jpg" alt=""><div class="go"><button class="btn" data-start="stock">Start the inventory demo</button><span>No sign-up. Sample data only.</span></div></div>
+  <div class="under"><span id="stock-note" aria-live="polite">Dashboard: sales, food cost, expiring items and what to reorder.</span><a data-full="stock" href="demos/stock/index.html?as=owner#/dashboard" target="_blank" rel="noopener">Open full screen</a></div>
+</div></section>
+
+<section class="sheet"><div class="wrap split">
+  <div class="txt"><h2>Know what a plate really costs</h2><p class="lead">A busy night can still lose money. List the ingredients once and the system shows the cost beside the selling price of every dish.</p><p>When a supplier raises a price, update that one ingredient and every dish that uses it is recomputed.</p></div>
+  <div class="screen"><img src="img/stock-recipes.jpg" alt="Menu items with ingredient lists, price, cost and food cost percentage" width="1360" height="850" loading="lazy"></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="intro"><h2>Everything the restaurant can include</h2><p class="lead">Start with ordering, or with inventory, or run both together.</p></div>
+  <ul class="feat">
+    <li><h3>Online ordering</h3><p>A menu page customers open from a link or QR code.</p></li>
+    <li><h3>Kitchen board</h3><p>New, preparing and ready, updated live.</p></li>
+    <li><h3>Walk-in orders</h3><p>Counter sales in the same record as online sales.</p></li>
+    <li><h3>Deliveries</h3><p>Fees by distance, assigned riders and order tracking.</p></li>
+    <li><h3>Recipes</h3><p>Ingredients deducted with every item sold.</p></li>
+    <li><h3>Low stock and reorder</h3><p>See what to buy before you run out.</p></li>
+    <li><h3>Food cost</h3><p>Cost and margin for each dish.</p></li>
+    <li><h3>Waste and counts</h3><p>Spoilage and corrections, each with a reason.</p></li>
+    <li><h3>Expiry dates</h3><p>Use the oldest stock first.</p></li>
+    <li><h3>Menu control</h3><p>Change prices, photos and sold-out items yourself.</p></li>
+    <li><h3>Excel reports</h3><p>Daily, weekly, monthly or custom dates.</p></li>
+    <li><h3>Staff access</h3><p>Separate logins for owner, manager, cashier and rider.</p></li>
+  </ul>
+</div></section>
+
+<section class="" id="safety"><div class="wrap two">
+  <div class="intro"><h2>Your data stays yours</h2><p>Customer details, sales and recipes are private. Here is how it is protected, who owns it and what happens after launch.</p><a href="faq.html#data">All privacy and security answers</a><a href="faq.html#owner">Ownership and hosting</a><a href="faq.html#care">Maintenance</a></div>
+  <div class="faq"><details><summary>How do you keep our data private?</summary><p>Your business gets its own separate database. Every person signs in with their own account, and each role can only open the pages you allow. Those limits are enforced in the database itself, not only hidden on the screen.</p></details>
+<details><summary>Can the system be hacked?</summary><p>No honest developer can promise that any online system is impossible to hack. What I do is lower the risk: separate logins, access by role, encrypted connections, a database that refuses requests without permission, regular updates and backups in case something still goes wrong.</p></details>
+<details><summary>Is our data mixed with your other clients?</summary><p>No. Each client has a separate database with its own logins and keys. Another client's staff cannot sign in to your system or search your records.</p></details>
+<details><summary>Can you see our data?</summary><p>I need administrator access while I build, fix or maintain the system. I open records only when the work needs it, I do not share or sell them, and you can remove my access. We can put this in a confidentiality agreement.</p></details>
+<details><summary>Where is our data stored?</summary><p>In a professional cloud database service, not on a computer in your office or on my laptop. It is encrypted while it travels and while it is stored. If your front desk computer breaks or gets stolen, your records are still there.</p></details>
+<details><summary>Are backups made?</summary><p>Yes, for a live system. The plan I recommend for paying clients includes automatic daily backups kept for seven days. You can also download your records to Excel and keep your own copy. Longer backup periods can be added.</p></details>
+<details><summary>Can staff change or delete records without us knowing?</summary><p>Important actions are recorded with the name, date and time. In the hotel system, a closed day is locked and corrections are posted as new entries.</p></details>
+<details><summary>What happens when an employee leaves?</summary><p>Turn off their account right away. They can no longer sign in, and everything they recorded stays under their name.</p></details></div>
+</div></section>
+
+<section class="sheet"><div class="wrap two">
+  <div class="intro"><h2>Questions restaurants ask</h2><a href="faq.html#restaurants">See all restaurant questions</a></div>
+  <div class="faq"><details><summary>We have never used a system before. Is that a problem?</summary><p>No. Most of the screens follow the forms you already use: a room board, a guest bill, an order ticket, a stock list. Each person only sees the pages they need for their job.</p></details>
+<details><summary>Can we start with one part and add more later?</summary><p>Yes. Many businesses are better off starting with the part that hurts most, such as cashiering or inventory, and adding the rest when the team is comfortable.</p></details>
+<details><summary>How much does it cost?</summary><p>The price depends on which parts you need, how many rooms, outlets or staff will use it, and how much needs to be custom. You get a written quote first, so you know the full amount before you decide.</p></details>
+<details><summary>What does the restaurant system cover?</summary><p>Online ordering, a live kitchen order board, walk-in orders, deliveries and riders, menu and prices, recipes, ingredient stock, sales reports and staff access.</p></details>
+<details><summary>How does ordering work?</summary><p>A customer opens your page, picks items and sends the order. It appears on the kitchen screen right away, and staff move it from New to Preparing to Ready.</p></details>
+<details><summary>Do customers need to download an app?</summary><p>No. It opens in the browser from a link or a QR code.</p></details>
+<details><summary>Can customers pay online?</summary><p>The ordering demo lets a customer choose cash or GCash, and your staff confirm the payment. Automatic online payment needs an account with a payment provider, which charges its own fees, and can be added.</p></details>
+<details><summary>Can we change the menu and prices ourselves?</summary><p>Yes. Whoever you give access to can add items, change prices, write descriptions and upload photos from a computer or a phone.</p></details>
+<details><summary>How does the inventory deduct by itself?</summary><p>Each menu item has a recipe. When one burger is sold, the system deducts one bun, one patty, one slice of cheese and so on.</p></details>
+<details><summary>Will it tell us what to buy?</summary><p>Yes. Set a minimum for each item. Anything below it shows on the low stock or reorder list.</p></details></div>
+</div></section>
+
+</main>
+<section class="contact" id="contact"><div class="wrap">
+  <div><h2>Tell me what your day looks like.</h2><p class="lead">Send your type of business, how many rooms or tables you have, and the one thing you wish would stop going wrong. Feel free to reach out, even if you are only comparing options.</p></div>
+  <div class="card"><a class="num" href="tel:+639260625653">+63 926 062 5653</a><div class="row"><a class="btn" href="tel:+639260625653">Call</a><a class="btn line" href="sms:+639260625653?&amp;body=Hi%20Dominic%2C%20I%20tried%20the%20restaurant%20demo%20and%20I%20would%20like%20to%20ask%20about%20a%20system%20for%20our%20restaurant.">Send a text</a><button class="btn line" type="button" data-copy="+639260625653">Copy number</button></div></div>
+</div></section>
+<footer><div class="wrap"><span>Dom Design, by Dominic Abrematea. Demos use sample data only.</span><a href="hotels.html">Hotels</a><a href="restaurants.html">Restaurants</a><a href="faq.html">FAQ</a></div></footer>
+<script src="js/site.js"></script>
+</body>
+</html>
