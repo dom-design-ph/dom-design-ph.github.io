@@ -1,12 +1,13 @@
 /* Dom Design. The look comes from green ledger paper: ruled lines, a red margin, pen ink. */
 :root {
   --paper: #edf3ea; --sheet: #fafcf8; --rule: #c9dbc7; --ink: #14261e; --soft: #4b6156; --red: #c4322b;
-  --blue: #1d4191; --flame: #b5401b; --accent: #17603f; --on: #fff;
+  --blue: #1d4191; --flame: #b5401b; --folder: #7d5200; --accent: #17603f; --on: #fff;
   --font: "Archivo", "Segoe UI", system-ui, sans-serif; --pen: "Kalam", "Segoe Print", cursive;
   --wrap: 1180px; --r: 6px;
 }
 .is-hotel { --accent: var(--blue); }
 .is-rest { --accent: var(--flame); }
+.is-office { --accent: var(--folder); }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 84px; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 var(--font); -webkit-font-smoothing: antialiased; }
@@ -64,7 +65,8 @@ section { padding: clamp(60px, 8vw, 104px) 0; }
 /* two doors */
 .doors { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
 .door { display: grid; grid-template-rows: auto 1fr; background: var(--accent); color: #fff; border-radius: 10px; overflow: hidden; }
-.door.h { --accent: var(--blue); } .door.r { --accent: var(--flame); }
+.door.h { --accent: var(--blue); } .door.r { --accent: var(--flame); } .door.o { --accent: var(--folder); }
+.doors.three { grid-template-columns: repeat(3, 1fr); gap: 24px; } .doors.three .txt { padding: 26px 24px 24px; } .doors.three figure { height: 230px; margin-left: 24px; } .else { margin-top: 26px; font-size: 18px; }
 .door .txt { padding: 30px 30px 26px; display: grid; gap: 14px; align-content: start; }
 .door p { color: rgb(255 255 255 / .92); } .door h3 { font-size: 30px; font-stretch: 88%; }
 .door .btn { background: #fff; border-color: #fff; color: var(--ink); justify-self: start; } .door .btn:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
@@ -126,10 +128,11 @@ footer { background: var(--ink); color: #c6d6cc; border-top: 1px solid #34493e; 
   .split.flip .screen { order: 0; } .steps { grid-template-columns: 1fr 1fr; } .feat { grid-template-columns: 1fr 1fr; } .try { grid-template-columns: 1fr; }
   .pair { grid-template-columns: minmax(0, 1fr); } .toc { position: static; grid-template-columns: 1fr 1fr; gap: 2px 16px; }
 }
+@media (max-width: 960px) { .doors.three { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 680px) {
   body { font-size: 16.5px; }
   html { scroll-padding-top: 120px; }
-  .top .wrap { flex-wrap: wrap; gap: 0 16px; padding-block: 8px 0; } .top nav { order: 3; width: 100%; margin: 0; justify-content: space-between; } .top .btn { margin-left: auto; }
+  .top .wrap { flex-wrap: wrap; gap: 0 16px; padding-block: 8px 0; } .top nav { order: 3; width: 100%; margin: 0; gap: 10px; justify-content: space-between; } .top .btn { margin-left: auto; }
   .doors, .steps, .feat { grid-template-columns: minmax(0, 1fr); } .steps { gap: 24px; }
   .scene { min-height: 400px; } .logbook { width: 88%; font-size: 16px; padding-left: 52px; } .scene .screen { width: 94%; }
   .door figure { height: 200px; margin-left: 20px; } .door .txt { padding: 24px 20px; }
